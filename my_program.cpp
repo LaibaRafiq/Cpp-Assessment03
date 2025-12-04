@@ -15,7 +15,7 @@
 #include <ctime>
 using namespace std;
 
-// Encryption key for XOR cipher
+
 const string ENCRYPTION_KEY = "BookRental2024SecureKey!";
 
 string encryptDecrypt(const string& data) {
@@ -138,7 +138,7 @@ public:
             file.write(encrypted.c_str(), encrypted.length());
             file.close();
         } catch (...) {
-            // Silent fail for transaction logging
+        
         }
     }
     
